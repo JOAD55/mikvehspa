@@ -436,6 +436,11 @@ button { font-family: inherit; cursor: pointer; }
   color: var(--color-primary-dark);
 }
 
+.catalogo__detalle-meta i {
+  color: var(--color-accent-dark);
+  margin-right: .35em;
+}
+
 @media (max-width: 900px) {
   .catalogo__stage {
     grid-template-columns: 1fr;
@@ -563,6 +568,15 @@ button { font-family: inherit; cursor: pointer; }
   gap: .7em;
   font-weight: 500;
   color: var(--color-primary-dark);
+}
+
+.contacto__datos li { display: flex; align-items: center; gap: .7em; }
+
+.contacto__datos i {
+  color: var(--color-accent-dark);
+  width: 1.1em;
+  text-align: center;
+  font-size: .95em;
 }
 
 .form {
