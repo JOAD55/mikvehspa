@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Vista previa de la ubicación en el mapa">
+  <defs>
+    <linearGradient id="bg-mapa" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1ece2"/>
+      <stop offset="1" stop-color="#e4ddd0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="480" fill="url(#bg-mapa)"/>
+
+  <g stroke="#c9c2b2" stroke-width="2">
+    <path d="M0,90 H640"/>
+    <path d="M0,190 H640"/>
+    <path d="M0,300 H640"/>
+    <path d="M0,400 H640"/>
+    <path d="M110,0 V480"/>
+    <path d="M260,0 V480"/>
+    <path d="M420,0 V480"/>
+    <path d="M540,0 V480"/>
+  </g>
+
+  <path d="M0,150 C160,210 420,60 640,140" stroke="#a97e48" stroke-width="5" fill="none" opacity=".55"/>
+  <path d="M60,480 C180,340 260,260 340,0" stroke="#5f7452" stroke-width="5" fill="none" opacity=".4"/>
+
+  <g transform="translate(320,220)">
+    <ellipse cx="0" cy="118" rx="34" ry="10" fill="#33352c" opacity=".12"/>
+    <path d="M0,0 C-42,0 -42,52 0,110 C42,52 42,0 0,0 Z" fill="#c3985f"/>
+    <circle cx="0" cy="38" r="16" fill="#faf7f2"/>
+  </g>
+
+  <g transform="translate(320,382)" font-family="Arial, sans-serif" text-anchor="middle">
+    <text y="0" font-size="17" fill="#4a5a40" font-weight="700">Mikveh Spa</text>
+    <text y="24" font-size="13" fill="#6c6e62">Imagen temporal — se reemplazará por una captura real</text>
+  </g>
+</svg>
