@@ -326,11 +326,13 @@ button { font-family: inherit; cursor: pointer; }
   display: flex;
   align-items: center;
   gap: 12px;
+  min-width: 0;
 }
 
 .carousel__viewport {
   overflow: hidden;
   flex: 1;
+  min-width: 0;
   border-radius: var(--radius-l);
   touch-action: pan-y;
 }
