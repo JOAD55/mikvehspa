@@ -540,6 +540,13 @@ button { font-family: inherit; cursor: pointer; }
   color: var(--color-primary-dark);
 }
 
+.form__opcional {
+  font-weight: 400;
+  color: var(--color-text-soft);
+  text-transform: none;
+  letter-spacing: normal;
+}
+
 .form__field input,
 .form__field select,
 .form__field textarea {
