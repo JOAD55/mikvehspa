@@ -56,7 +56,30 @@
     <div class="container">
       <p class="eyebrow eyebrow--center">Nuestros servicios</p>
       <h2 class="section-title">Catálogo</h2>
-      <p class="section-lead">Próximamente.</p>
+      <p class="section-lead">Desliza entre nuestros tratamientos y descubre los detalles de cada uno.</p>
+
+      <div class="catalogo__filtros" id="catalogoFiltros" role="tablist" aria-label="Filtrar por categoría">
+        <button class="filtro is-active" data-categoria="todos" type="button">Todos</button>
+        <button class="filtro" data-categoria="masoterapia" type="button">Masoterapia</button>
+        <button class="filtro" data-categoria="depilacion" type="button">Depilación</button>
+        <button class="filtro" data-categoria="belleza" type="button">Belleza</button>
+      </div>
+
+      <div class="catalogo__stage">
+        <div class="catalogo__carousel">
+          <button class="carousel__arrow carousel__arrow--prev" id="prevBtn" type="button" aria-label="Servicio anterior">‹</button>
+
+          <div class="carousel__viewport" id="carouselViewport">
+            <ul class="carousel__track" id="carouselTrack"></ul>
+          </div>
+
+          <button class="carousel__arrow carousel__arrow--next" id="nextBtn" type="button" aria-label="Servicio siguiente">›</button>
+        </div>
+
+        <aside class="catalogo__detalle" id="catalogoDetalle" aria-live="polite"></aside>
+
+        <div class="carousel__dots" id="carouselDots"></div>
+      </div>
     </div>
   </section>
   <!-- /FEATURE:catalog-carousel -->
@@ -115,6 +138,8 @@
   <p class="site-footer__copy">© <span id="anio"></span> Mikveh Spa. Todos los derechos reservados.</p>
 </footer>
 
+<script src="js/services.js"></script>
+<script src="js/catalog.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

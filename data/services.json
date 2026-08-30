@@ -1,0 +1,134 @@
+[
+  {
+    "id": "masaje-relajante-sueco",
+    "categoria": "masoterapia",
+    "categoriaLabel": "Masoterapia",
+    "nombre": "Masaje Relajante Sueco",
+    "resumen": "Técnica clásica de movimientos suaves y envolventes para liberar tensión y calmar la mente.",
+    "descripcion": "Masaje corporal completo con maniobras suaves y fluidas que estimulan la circulación, reducen el estrés y devuelven la sensación de ligereza al cuerpo. Ideal como primera experiencia en spa.",
+    "duracion": "60 min",
+    "precio": 750,
+    "imagen": "assets/services/masoterapia.svg"
+  },
+  {
+    "id": "masaje-tejido-profundo",
+    "categoria": "masoterapia",
+    "categoriaLabel": "Masoterapia",
+    "nombre": "Masaje de Tejido Profundo",
+    "resumen": "Presión firme y sostenida enfocada en nudos musculares y contracturas persistentes.",
+    "descripcion": "Trabajo de presión profunda sobre capas musculares y fascia, pensado para liberar contracturas crónicas, mejorar la movilidad y aliviar dolores derivados de malas posturas o esfuerzo físico.",
+    "duracion": "75 min",
+    "precio": 950,
+    "imagen": "assets/services/masoterapia.svg"
+  },
+  {
+    "id": "masaje-piedras-calientes",
+    "categoria": "masoterapia",
+    "categoriaLabel": "Masoterapia",
+    "nombre": "Masaje con Piedras Calientes",
+    "resumen": "Piedras volcánicas templadas que relajan el músculo en profundidad desde el primer minuto.",
+    "descripcion": "El calor de las piedras volcánicas se combina con maniobras de masoterapia para dilatar los vasos sanguíneos, relajar la musculatura y generar una sensación de calma profunda y duradera.",
+    "duracion": "80 min",
+    "precio": 1050,
+    "imagen": "assets/services/masoterapia.svg"
+  },
+  {
+    "id": "masaje-terapeutico-deportivo",
+    "categoria": "masoterapia",
+    "categoriaLabel": "Masoterapia",
+    "nombre": "Masaje Terapéutico Deportivo",
+    "resumen": "Enfocado en recuperación muscular antes y después de actividad física intensa.",
+    "descripcion": "Diseñado para deportistas y personas activas: combina estiramientos asistidos, presión profunda y técnicas de liberación miofascial para acelerar la recuperación y prevenir lesiones.",
+    "duracion": "60 min",
+    "precio": 900,
+    "imagen": "assets/services/masoterapia.svg"
+  },
+  {
+    "id": "depilacion-cera-piernas",
+    "categoria": "depilacion",
+    "categoriaLabel": "Depilación",
+    "nombre": "Depilación con Cera — Piernas Completas",
+    "resumen": "Cera tibia de uso profesional para una piel suave y libre de vello por semanas.",
+    "descripcion": "Depilación de piernas completas con cera tibia formulada para piel sensible, seguida de tratamiento calmante que reduce el enrojecimiento y previene vellos enterrados.",
+    "duracion": "45 min",
+    "precio": 480,
+    "imagen": "assets/services/depilacion.svg"
+  },
+  {
+    "id": "depilacion-cera-facial",
+    "categoria": "depilacion",
+    "categoriaLabel": "Depilación",
+    "nombre": "Depilación con Cera — Facial",
+    "resumen": "Diseño y depilación de cejas, labio superior y mentón con técnica de precisión.",
+    "descripcion": "Servicio de depilación facial que incluye diseño de cejas y limpieza de vello en labio superior y mentón, con productos hipoalergénicos aptos para piel sensible.",
+    "duracion": "25 min",
+    "precio": 280,
+    "imagen": "assets/services/depilacion.svg"
+  },
+  {
+    "id": "depilacion-laser-axilas",
+    "categoria": "depilacion",
+    "categoriaLabel": "Depilación",
+    "nombre": "Depilación Láser — Axilas",
+    "resumen": "Reducción progresiva y duradera del vello con tecnología láser de última generación.",
+    "descripcion": "Sesión de depilación láser en zona de axilas, orientada a la reducción progresiva del vello con resultados duraderos. Incluye valoración de fototipo de piel antes de iniciar.",
+    "duracion": "20 min",
+    "precio": 400,
+    "imagen": "assets/services/depilacion.svg"
+  },
+  {
+    "id": "depilacion-laser-bikini",
+    "categoria": "depilacion",
+    "categoriaLabel": "Depilación",
+    "nombre": "Depilación Láser — Zona Bikini",
+    "resumen": "Tratamiento láser especializado para zona íntima, con protocolo de máxima comodidad.",
+    "descripcion": "Depilación láser en zona bikini con protocolo diseñado para minimizar molestias, aplicado por personal capacitado y bajo estrictos estándares de higiene y privacidad.",
+    "duracion": "30 min",
+    "precio": 650,
+    "imagen": "assets/services/depilacion.svg"
+  },
+  {
+    "id": "facial-hidratante-profundo",
+    "categoria": "belleza",
+    "categoriaLabel": "Belleza",
+    "nombre": "Facial Hidratante Profundo",
+    "resumen": "Rutina facial en varios pasos que devuelve luminosidad e hidratación intensa a la piel.",
+    "descripcion": "Tratamiento facial que combina limpieza, exfoliación suave, mascarilla hidratante y masaje facial para restaurar la barrera de hidratación natural de la piel y dejarla luminosa.",
+    "duracion": "50 min",
+    "precio": 620,
+    "imagen": "assets/services/belleza.svg"
+  },
+  {
+    "id": "limpieza-facial-profunda",
+    "categoria": "belleza",
+    "categoriaLabel": "Belleza",
+    "nombre": "Limpieza Facial Profunda",
+    "resumen": "Extracción, exfoliación y desincrustación para piel más limpia y equilibrada.",
+    "descripcion": "Limpieza facial completa con extracción de puntos negros, exfoliación mecánica y mascarilla purificante, recomendada para pieles mixtas o con tendencia grasa.",
+    "duracion": "55 min",
+    "precio": 580,
+    "imagen": "assets/services/belleza.svg"
+  },
+  {
+    "id": "tratamiento-antiedad",
+    "categoria": "belleza",
+    "categoriaLabel": "Belleza",
+    "nombre": "Tratamiento Anti-edad",
+    "resumen": "Protocolo facial con activos firmantes para líneas de expresión y pérdida de firmeza.",
+    "descripcion": "Protocolo facial avanzado con activos antioxidantes y firmantes, combinado con masaje de drenaje y mascarilla reafirmante para atenuar líneas de expresión y mejorar la elasticidad.",
+    "duracion": "65 min",
+    "precio": 890,
+    "imagen": "assets/services/belleza.svg"
+  },
+  {
+    "id": "manicure-pedicure-spa",
+    "categoria": "belleza",
+    "categoriaLabel": "Belleza",
+    "nombre": "Manicure y Pedicure Spa",
+    "resumen": "Ritual completo de manos y pies con exfoliación, masaje e hidratación profunda.",
+    "descripcion": "Ritual de manicure y pedicure que incluye exfoliación, masaje relajante, hidratación profunda y esmaltado, para manos y pies completamente renovados.",
+    "duracion": "70 min",
+    "precio": 540,
+    "imagen": "assets/services/belleza.svg"
+  }
+]

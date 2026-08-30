@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Belleza">
+  <defs>
+    <linearGradient id="bg-bel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9b98c"/>
+      <stop offset="1" stop-color="#5f7452"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg-bel)"/>
+  <circle cx="410" cy="80" r="130" fill="#ffffff" opacity=".07"/>
+  <circle cx="50" cy="300" r="110" fill="#ffffff" opacity=".07"/>
+  <g fill="#faf7f2" opacity=".9">
+    <g transform="translate(240,180)">
+      <ellipse rx="16" ry="34" transform="rotate(0)"/>
+      <ellipse rx="16" ry="34" transform="rotate(72)"/>
+      <ellipse rx="16" ry="34" transform="rotate(144)"/>
+      <ellipse rx="16" ry="34" transform="rotate(216)"/>
+      <ellipse rx="16" ry="34" transform="rotate(288)"/>
+      <circle r="14" fill="#c3985f"/>
+    </g>
+  </g>
+</svg>

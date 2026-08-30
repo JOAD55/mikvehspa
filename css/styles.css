@@ -279,6 +279,169 @@ button { font-family: inherit; cursor: pointer; }
 .hero__actions { display: flex; gap: 16px; flex-wrap: wrap; }
 
 /* ============================================================
+   Catálogo — carrusel + panel de detalle
+   ============================================================ */
+
+.catalogo { padding: 100px 0; }
+
+.catalogo__filtros {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 52px;
+}
+
+.filtro {
+  padding: .55em 1.4em;
+  border-radius: 999px;
+  border: 1.5px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: .85rem;
+  font-weight: 500;
+  color: var(--color-text-soft);
+  transition: var(--transition);
+}
+
+.filtro:hover { border-color: var(--color-primary-light); color: var(--color-primary-dark); }
+
+.filtro.is-active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+.catalogo__stage {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  grid-template-areas:
+    "carrusel detalle"
+    "puntos   detalle";
+  gap: 20px 48px;
+  align-items: stretch;
+}
+
+.catalogo__carousel {
+  grid-area: carrusel;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.carousel__viewport {
+  overflow: hidden;
+  flex: 1;
+  border-radius: var(--radius-l);
+  touch-action: pan-y;
+}
+
+.carousel__track {
+  display: flex;
+  transition: transform 420ms cubic-bezier(.4, 0, .2, 1);
+}
+
+.carousel__card {
+  flex: 0 0 100%;
+  background: var(--color-surface);
+  border-radius: var(--radius-l);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  cursor: grab;
+}
+
+.carousel__card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+
+.carousel__card-body { padding: 26px 28px 30px; }
+
+.carousel__card-body h3 { font-size: 1.35rem; margin-bottom: .15em; }
+
+.carousel__card-price { color: var(--color-text-soft); font-size: .9rem; margin: 0; }
+
+.tag {
+  display: inline-block;
+  background: var(--color-bg-alt);
+  color: var(--color-primary-dark);
+  font-size: .7rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  padding: .35em .85em;
+  border-radius: 999px;
+  margin-bottom: .8em;
+  font-weight: 600;
+}
+
+.carousel__arrow {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--color-primary-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.carousel__arrow:hover { background: var(--color-primary); color: #fff; border-color: var(--color-primary); }
+.carousel__arrow:disabled { opacity: .35; cursor: not-allowed; }
+.carousel__arrow:disabled:hover { background: var(--color-surface); color: var(--color-primary-dark); }
+
+.carousel__dots {
+  grid-area: puntos;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-border);
+  border: none;
+  padding: 0;
+  transition: var(--transition);
+}
+
+.dot.is-active { background: var(--color-primary); width: 22px; border-radius: 4px; }
+
+.catalogo__detalle {
+  grid-area: detalle;
+  background: var(--color-surface);
+  border-radius: var(--radius-l);
+  padding: 44px 40px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 1;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.catalogo__detalle.is-updating { opacity: 0; transform: translateX(8px); }
+
+.catalogo__detalle-desc { color: var(--color-text-soft); }
+
+.catalogo__detalle-meta {
+  display: flex;
+  gap: 22px;
+  margin: .2em 0 1.8em;
+  font-weight: 500;
+  color: var(--color-primary-dark);
+}
+
+@media (max-width: 900px) {
+  .catalogo__stage {
+    grid-template-columns: 1fr;
+    grid-template-areas: "carrusel" "puntos" "detalle";
+  }
+}
+
+/* ============================================================
    Nosotros
    ============================================================ */
 
