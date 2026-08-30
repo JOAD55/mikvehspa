@@ -487,6 +487,104 @@ button { font-family: inherit; cursor: pointer; }
 }
 
 /* ============================================================
+   Contacto / formulario de reserva
+   ============================================================ */
+
+.contacto { padding: 100px 0; background: var(--color-bg-alt); }
+
+.contacto__inner {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.contacto__intro p { color: var(--color-text-soft); }
+
+.contacto__datos {
+  margin-top: 1.5em;
+  display: flex;
+  flex-direction: column;
+  gap: .7em;
+  font-weight: 500;
+  color: var(--color-primary-dark);
+}
+
+.form {
+  background: var(--color-surface);
+  padding: 40px;
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow-card);
+}
+
+.form__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 20px;
+}
+
+.form__field {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: .4em;
+  border-radius: var(--radius-s);
+  transition: box-shadow 260ms ease;
+}
+
+.form__field label {
+  font-size: .82rem;
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+
+.form__field input,
+.form__field select,
+.form__field textarea {
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-s);
+  padding: .75em .9em;
+  font-family: inherit;
+  font-size: .95rem;
+  background: var(--color-bg);
+  color: var(--color-text);
+  transition: var(--transition);
+}
+
+.form__field input:focus,
+.form__field select:focus,
+.form__field textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.form__field.is-invalid input,
+.form__field.is-invalid select {
+  border-color: #c0523f;
+}
+
+.form__field--highlight {
+  box-shadow: 0 0 0 4px rgba(195, 152, 95, .35);
+}
+
+.form__submit { width: 100%; margin-top: 6px; }
+
+.form__estado {
+  margin: 14px 0 0;
+  font-size: .9rem;
+  text-align: center;
+  min-height: 1.2em;
+}
+
+.form__estado.is-success { color: var(--color-primary-dark); font-weight: 600; }
+.form__estado.is-error { color: #c0523f; font-weight: 600; }
+
+@media (max-width: 900px) {
+  .contacto__inner { grid-template-columns: 1fr; }
+  .form__grid { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
    Footer
    ============================================================ */
 
