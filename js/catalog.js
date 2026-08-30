@@ -64,7 +64,7 @@
         <h3>${s.nombre}</h3>
         <p class="catalogo__detalle-desc">${s.descripcion}</p>
         <div class="catalogo__detalle-meta">
-          <span>⏱ ${s.duracion}</span>
+          <span><i class="fa-regular fa-clock" aria-hidden="true"></i> ${s.duracion}</span>
           <span>${formateaPrecio(s.precio)}</span>
         </div>
         <button class="btn btn--primary" id="btnReservarServicio" type="button">Reservar este servicio</button>
