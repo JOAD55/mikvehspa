@@ -107,10 +107,56 @@
 
   <!-- FEATURE:contact-form -->
   <section class="contacto" id="contacto">
-    <div class="container">
-      <p class="eyebrow eyebrow--center">Agenda tu cita</p>
-      <h2 class="section-title">Contacto</h2>
-      <p class="section-lead">Próximamente.</p>
+    <div class="container contacto__inner">
+      <div class="contacto__intro">
+        <p class="eyebrow">Agenda tu cita</p>
+        <h2 class="section-title section-title--left">Reserva tu espacio de bienestar</h2>
+        <p>Cuéntanos qué servicio te interesa y nos pondremos en contacto para confirmar tu cita.</p>
+        <ul class="contacto__datos">
+          <li>📍 Av. Bienestar 123, Ciudad</li>
+          <li>📞 +52 55 0000 0000</li>
+          <li>✉️ hola@mikvehspa.com</li>
+        </ul>
+      </div>
+
+      <form class="form" id="formReserva" novalidate>
+        <div class="form__grid">
+          <div class="form__field">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" required autocomplete="name">
+          </div>
+          <div class="form__field">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" required autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="form__field">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+
+        <div class="form__grid">
+          <div class="form__field">
+            <label for="servicio">Servicio de interés</label>
+            <select id="servicio" name="servicio" required>
+              <option value="" disabled selected>Selecciona un servicio</option>
+            </select>
+          </div>
+          <div class="form__field">
+            <label for="fecha">Fecha preferida</label>
+            <input type="date" id="fecha" name="fecha">
+          </div>
+        </div>
+
+        <div class="form__field">
+          <label for="mensaje">Mensaje (opcional)</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos si tienes alguna preferencia u observación"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--primary form__submit">Enviar solicitud</button>
+        <p class="form__estado" id="formEstado" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
   <!-- /FEATURE:contact-form -->
@@ -140,6 +186,7 @@
 
 <script src="js/services.js"></script>
 <script src="js/catalog.js"></script>
+<script src="js/contacto.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
