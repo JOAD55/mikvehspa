@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mikveh Spa — Masoterapia, Depilación y Belleza</title>
+<meta name="description" content="Mikveh Spa: masoterapia, depilación y tratamientos de belleza. Reserva tu cita en un espacio pensado para tu bienestar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header" id="inicio">
+  <div class="container site-header__inner">
+    <a href="#inicio" class="logo">Mikveh <span>Spa</span></a>
+
+    <nav class="nav" id="nav">
+      <ul class="nav__list">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <a href="#contacto" class="btn btn--primary btn--small nav__cta">Reservar cita</a>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container hero__inner">
+      <p class="eyebrow">Bienestar &amp; belleza</p>
+      <h1>Un respiro para tu cuerpo, <br> un momento para ti.</h1>
+      <p class="hero__lead">
+        En Mikveh Spa combinamos masoterapia, depilación y tratamientos de
+        belleza en un espacio diseñado para tu descanso. Descubre nuestro
+        catálogo y agenda tu cita en minutos.
+      </p>
+      <div class="hero__actions">
+        <a href="#catalogo" class="btn btn--primary">Ver catálogo</a>
+        <a href="#contacto" class="btn btn--outline">Reservar cita</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE:catalog-carousel -->
+  <section class="catalogo" id="catalogo">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Nuestros servicios</p>
+      <h2 class="section-title">Catálogo</h2>
+      <p class="section-lead">Desliza entre nuestros tratamientos y descubre los detalles de cada uno.</p>
+
+      <div class="catalogo__filtros" id="catalogoFiltros" role="tablist" aria-label="Filtrar por categoría">
+        <button class="filtro is-active" data-categoria="todos" type="button">Todos</button>
+        <button class="filtro" data-categoria="masoterapia" type="button">Masoterapia</button>
+        <button class="filtro" data-categoria="depilacion" type="button">Depilación</button>
+        <button class="filtro" data-categoria="belleza" type="button">Belleza</button>
+      </div>
+
+      <div class="catalogo__stage">
+        <div class="catalogo__carousel">
+          <button class="carousel__arrow carousel__arrow--prev" id="prevBtn" type="button" aria-label="Servicio anterior">‹</button>
+
+          <div class="carousel__viewport" id="carouselViewport">
+            <ul class="carousel__track" id="carouselTrack"></ul>
+          </div>
+
+          <button class="carousel__arrow carousel__arrow--next" id="nextBtn" type="button" aria-label="Servicio siguiente">›</button>
+        </div>
+
+        <aside class="catalogo__detalle" id="catalogoDetalle" aria-live="polite"></aside>
+
+        <div class="carousel__dots" id="carouselDots"></div>
+      </div>
+    </div>
+  </section>
+  <!-- /FEATURE:catalog-carousel -->
+
+  <section class="nosotros" id="nosotros">
+    <div class="container nosotros__inner">
+      <div class="nosotros__text">
+        <p class="eyebrow">Sobre nosotros</p>
+        <h2 class="section-title section-title--left">Cuidamos cada detalle de tu experiencia</h2>
+        <p>
+          Mikveh Spa nace para ofrecer un espacio de calma dentro de la
+          rutina diaria. Nuestro equipo de terapeutas certificados combina
+          técnicas de masoterapia, depilación y cuidado facial y corporal
+          para que cada visita se sienta hecha a tu medida.
+        </p>
+        <ul class="nosotros__lista">
+          <li>Terapeutas certificados</li>
+          <li>Productos y técnicas profesionales</li>
+          <li>Ambiente privado y relajante</li>
+        </ul>
+      </div>
+      <div class="nosotros__figure" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- FEATURE:location-section -->
+  <section class="ubicacion" id="ubicacion">
+    <div class="container ubicacion__inner">
+      <div class="ubicacion__texto">
+        <p class="eyebrow">Visítanos</p>
+        <h2 class="section-title section-title--left">Nuestra ubicación</h2>
+        <p>
+          Av Emiliano Zapata 325, Emiliano Zapata, 52918 Cdad. López Mateos, Méx.
+        </p>
+        <a
+          class="btn btn--outline"
+          href="https://www.google.com/maps/place/Av+Emiliano+Zapata+325,+Emiliano+Zapata,+52918+Cdad.+L%C3%B3pez+Mateos,+M%C3%A9x./@19.6075414,-99.2582736,19z/data=!3m1!4b1!4m6!3m5!1s0x85d21c18927ed405:0x165c5b4ce391e06a!8m2!3d19.6075401!4d-99.2576285!16s%2Fg%2F11c0zhn19l?entry=ttu&amp;g_ep=EgoyMDI2MDgyNi4wIKXMDSoASAFQAw%3D%3D"
+          target="_blank"
+          rel="noopener"
+        >
+          Ver en Google Maps
+        </a>
+      </div>
+
+      <a
+        class="ubicacion__mapa"
+        href="https://www.google.com/maps/place/Av+Emiliano+Zapata+325,+Emiliano+Zapata,+52918+Cdad.+L%C3%B3pez+Mateos,+M%C3%A9x./@19.6075414,-99.2582736,19z/data=!3m1!4b1!4m6!3m5!1s0x85d21c18927ed405:0x165c5b4ce391e06a!8m2!3d19.6075401!4d-99.2576285!16s%2Fg%2F11c0zhn19l?entry=ttu&amp;g_ep=EgoyMDI2MDgyNi4wIKXMDSoASAFQAw%3D%3D"
+        target="_blank"
+        rel="noopener"
+        aria-label="Abrir la ubicación de Mikveh Spa en Google Maps"
+      >
+        <img src="assets/ubicacion/mapa-placeholder.svg" alt="Vista previa del mapa de Mikveh Spa (imagen temporal, se reemplazará por una captura real)">
+        <span class="ubicacion__mapa-overlay">Ver en Google Maps ↗</span>
+      </a>
+    </div>
+  </section>
+  <!-- /FEATURE:location-section -->
+
+  <!-- FEATURE:contact-form -->
+  <section class="contacto" id="contacto">
+    <div class="container contacto__inner">
+      <div class="contacto__intro">
+        <p class="eyebrow">Agenda tu cita</p>
+        <h2 class="section-title section-title--left">Reserva tu espacio de bienestar</h2>
+        <p>Cuéntanos qué servicio te interesa y nos pondremos en contacto para confirmar tu cita.</p>
+        <ul class="contacto__datos">
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Av Emiliano Zapata 325, Emiliano Zapata, 52918 Cdad. López Mateos, Méx.</li>
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i> +52 55 0000 0000</li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> hola@mikvehspa.com</li>
+        </ul>
+      </div>
+
+      <form class="form" id="formReserva" novalidate>
+        <div class="form__grid">
+          <div class="form__field">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" required autocomplete="name">
+          </div>
+          <div class="form__field">
+            <label for="telefono">Teléfono <span class="form__opcional">(opcional)</span></label>
+            <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="form__field">
+          <label for="email">Correo electrónico <span class="form__opcional">(opcional)</span></label>
+          <input type="email" id="email" name="email" autocomplete="email">
+        </div>
+
+        <div class="form__grid">
+          <div class="form__field">
+            <label for="servicio">Servicio de interés</label>
+            <select id="servicio" name="servicio" required>
+              <option value="" disabled selected>Selecciona un servicio</option>
+            </select>
+          </div>
+          <div class="form__field">
+            <label for="fecha">Fecha preferida</label>
+            <input type="date" id="fecha" name="fecha">
+          </div>
+        </div>
+
+        <div class="form__field">
+          <label for="mensaje">Mensaje (opcional)</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos si tienes alguna preferencia u observación"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--primary form__submit">Enviar solicitud</button>
+        <p class="form__estado" id="formEstado" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+  <!-- /FEATURE:contact-form -->
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <p class="logo logo--footer">Mikveh <span>Spa</span></p>
+      <p>Masoterapia · Depilación · Belleza</p>
+    </div>
+    <div class="site-footer__col">
+      <h3>Contacto</h3>
+      <p>Av Emiliano Zapata 325, Emiliano Zapata, 52918 Cdad. López Mateos, Méx.</p>
+      <p>+52 55 0000 0000</p>
+      <p>hola@mikvehspa.com</p>
+    </div>
+    <div class="site-footer__col">
+      <h3>Horario</h3>
+      <p>Lunes: cerrado</p>
+      <p>Martes a domingo: 11:00 – 18:00</p>
+    </div>
+  </div>
+  <p class="site-footer__copy">© <span id="anio"></span> Mikveh Spa. Todos los derechos reservados.</p>
+</footer>
+
+<script src="js/services.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/contacto.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Depilación">
+  <defs>
+    <linearGradient id="bg-dep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c3985f"/>
+      <stop offset="1" stop-color="#8a6438"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg-dep)"/>
+  <circle cx="70" cy="70" r="110" fill="#ffffff" opacity=".07"/>
+  <circle cx="420" cy="300" r="140" fill="#ffffff" opacity=".07"/>
+  <g stroke="#faf7f2" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M240,110 C280,150 300,200 240,250 C180,200 200,150 240,110 Z" opacity=".9"/>
+    <path d="M150,260 C200,290 280,290 330,260" opacity=".55"/>
+    <path d="M170,90 C210,60 270,60 310,90" opacity=".55"/>
+  </g>
+</svg>
